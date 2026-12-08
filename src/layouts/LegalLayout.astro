@@ -1,4 +1,5 @@
 ---
+import { localize } from '../lib/url';
 import Layout from './Layout.astro';
 import Header from '../components/Header.astro';
 import PageHeader from '../components/PageHeader.astro';
@@ -111,7 +112,7 @@ const {
 						<div class="mt-14 rounded-2xl border border-border bg-surface p-7">
 							<h2 class="text-lg font-bold text-fg">{ctaHeading}</h2>
 							<p class="mt-2 text-sm text-fg-muted">{ctaBody}</p>
-							<Button href="/contact" class="mt-5">Contact us</Button>
+							<Button href={localize('/contact')} class="mt-5">Contact us</Button>
 						</div>
 					</div>
 				</div>

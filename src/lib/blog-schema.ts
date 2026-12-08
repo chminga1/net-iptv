@@ -1,6 +1,7 @@
 import { site } from '../data/site';
 import type { Author } from '../data/blog-strategy';
 import type { Post } from './blog';
+import { localize } from './url';
 
 /** JSON-LD builders for blog pages. Every URL is absolute against `origin`. */
 
@@ -14,7 +15,7 @@ const abs = (path: string, origin: URL): string => new URL(path, origin).href;
 export const organization = (origin: URL) => ({
 	'@type': 'Organization',
 	name: site.name,
-	url: abs('/', origin),
+	url: abs(localize('/'), origin),
 	logo: abs('/favicon.svg', origin),
 });
 
@@ -42,7 +43,7 @@ export const blogPostingSchema = (
 	description: post.data.description,
 	datePublished: post.data.publishDate.toISOString(),
 	dateModified: (post.data.updateDate ?? post.data.publishDate).toISOString(),
-	author: { '@type': 'Organization', name: author.name, url: abs('/', origin) },
+	author: { '@type': 'Organization', name: author.name, url: abs(localize('/'), origin) },
 	publisher: organization(origin),
 	mainEntityOfPage: { '@type': 'WebPage', '@id': abs(path, origin) },
 	keywords: [post.data.primaryKeyword, ...post.data.secondaryKeywords].join(', '),

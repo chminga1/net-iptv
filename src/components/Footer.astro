@@ -1,4 +1,5 @@
 ---
+import { localize } from '../lib/url';
 import { Play } from '@lucide/astro';
 import { site } from '../data/site';
 
@@ -12,30 +13,30 @@ const columns: readonly Column[] = [
 	{
 		title: 'Product',
 		links: [
-			{ label: 'Live TV', href: '/features' },
-			{ label: 'Movies & VOD', href: '/#movies' },
-			{ label: 'Sports', href: '/#sports' },
-			{ label: 'Devices', href: '/devices' },
-			{ label: 'Pricing', href: '/pricing' },
+			{ label: 'Live TV', href: localize('/features') },
+			{ label: 'Movies & VOD', href: localize('/#movies') },
+			{ label: 'Sports', href: localize('/#sports') },
+			{ label: 'Devices', href: localize('/devices') },
+			{ label: 'Pricing', href: localize('/pricing') },
 		],
 	},
 	{
 		title: 'Support',
 		links: [
-			{ label: 'Setup guides', href: '/devices' },
-			{ label: 'Live chat', href: '/contact' },
-			{ label: 'FAQ', href: '/faq' },
-			{ label: 'Refund policy', href: '/terms#refunds' },
-			{ label: 'Contact us', href: '/contact' },
+			{ label: 'Setup guides', href: localize('/devices') },
+			{ label: 'Live chat', href: localize('/contact') },
+			{ label: 'FAQ', href: localize('/faq') },
+			{ label: 'Refund policy', href: localize('/terms#refunds') },
+			{ label: 'Contact us', href: localize('/contact') },
 		],
 	},
 	{
 		title: 'Company',
 		links: [
-			{ label: 'Blog', href: '/blog' },
-			{ label: 'Reseller program', href: '/contact' },
-			{ label: 'Terms of service', href: '/terms' },
-			{ label: 'Privacy policy', href: '/privacy' },
+			{ label: 'Blog', href: localize('/blog') },
+			{ label: 'Reseller program', href: localize('/contact') },
+			{ label: 'Terms of service', href: localize('/terms') },
+			{ label: 'Privacy policy', href: localize('/privacy') },
 		],
 	},
 ];
@@ -47,7 +48,7 @@ const year = new Date().getFullYear();
 	<div class="mx-auto max-w-7xl px-5 sm:px-8">
 		<div class="grid gap-10 md:grid-cols-4">
 			<div>
-				<a href="/" class="flex items-center gap-2.5">
+				<a href={localize('/')} class="flex items-center gap-2.5">
 					<span
 						class="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-[var(--brand-500)] to-[var(--accent-500)]"
 					>

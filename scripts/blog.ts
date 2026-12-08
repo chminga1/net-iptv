@@ -63,7 +63,7 @@ function postStates(): Map<string, 'published' | 'draft'> {
 const states = postStates();
 const stateOf = (slug: string) => states.get(slug) ?? 'planned';
 const describe = (e: KeywordEntry) =>
-	`/blog/${e.slug}  [${e.cluster} · ${e.role} · ${e.intent} · P${e.priority} · ${stateOf(e.slug)}]`;
+	`/blog/${e.slug}/en/  [${e.cluster} · ${e.role} · ${e.intent} · P${e.priority} · ${stateOf(e.slug)}]`;
 
 function find(query: string): void {
 	const q = normalize(query);

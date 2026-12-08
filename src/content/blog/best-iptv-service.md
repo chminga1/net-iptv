@@ -120,7 +120,7 @@ Compared with cable and satellite, IPTV usually costs less, needs no installatio
 | Devices | Smart TV, sticks, phones, PCs, boxes | Provider's box | Smart TV, sticks, phones, PCs |
 | Biggest risk | Provider quality and licensing | Price and lock-in | Fragmentation across many apps |
 
-For many households the answer isn't one or the other. A combination works well: a streaming app or two for series, and an IPTV service for live TV, news and sport. If you watch from another country, the trade-offs shift again; our hub on [watching TV from home abroad](/blog/watch-tv-abroad) covers that case.
+For many households the answer isn't one or the other. A combination works well: a streaming app or two for series, and an IPTV service for live TV, news and sport. If you watch from another country, the trade-offs shift again; our hub on [watching TV from home abroad](/blog/watch-tv-abroad/en/) covers that case.
 
 ## Choosing by what you watch
 
@@ -130,7 +130,7 @@ The best IPTV service for a sports fan, an expat family and a film lover can be 
 
 **Families.** Simultaneous connections decide this one. Count how many screens are used at the same time on a typical evening, and choose a plan that covers it without sharing logins outside the home. Multi-language audio and subtitles help in multilingual homes.
 
-**Expats and travellers.** Look for the channels and language you need, multi-language audio and an EPG in your time zone. Our [IPTV Germany guide](/blog/iptv-germany) shows how local rules can affect your options.
+**Expats and travellers.** Look for the channels and language you need, multi-language audio and an EPG in your time zone. Our [IPTV Germany guide](/blog/iptv-germany/en/) shows how local rules can affect your options.
 
 **Film and series lovers.** The on-demand library matters more than the channel count: how large it is, how quickly new titles appear, and whether audio and subtitle options are available.
 
@@ -171,7 +171,7 @@ As an example of what a transparent pricing page looks like, ours lists every pl
 
 Net IPTV is an option worth testing if you want a large live and on-demand library on the devices you already own, with prepaid plans, no contract and a written 7-day money-back guarantee. Because we're not neutral, we've published our own transparent review with the limitations included, so you can judge us against the criteria above.
 
-Our [Net IPTV review](/blog/net-iptv-review) covers what every plan includes, the full price comparison by plan length, the limitations worth knowing, and the exact trial checks we suggest. Apply the same scrutiny to us as to anyone else: read the terms, test at peak time, and ask support something difficult.
+Our [Net IPTV review](/blog/net-iptv-review/en/) covers what every plan includes, the full price comparison by plan length, the limitations worth knowing, and the exact trial checks we suggest. Apply the same scrutiny to us as to anyone else: read the terms, test at peak time, and ask support something difficult.
 
 ## Questions to ask a provider before you subscribe
 
@@ -252,4 +252,4 @@ You can choose an IPTV service with confidence in a week: shortlist on paper, qu
 
 ## Conclusion
 
-The best IPTV service isn't the one with the most channels or the lowest price; it's the one that's transparent, plausible for its price, stable at peak time on your connection, and willing to let you prove all of that with a trial. Use the ten criteria to shortlist, the red flags to rule providers out, and a weekend trial to decide. If you'd like to start with us, compare the plans on the [pricing page](/pricing) and ask for a free trial first.
+The best IPTV service isn't the one with the most channels or the lowest price; it's the one that's transparent, plausible for its price, stable at peak time on your connection, and willing to let you prove all of that with a trial. Use the ten criteria to shortlist, the red flags to rule providers out, and a weekend trial to decide. If you'd like to start with us, compare the plans on the [pricing page](/pricing/en/) and ask for a free trial first.

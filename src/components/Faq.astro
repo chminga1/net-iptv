@@ -1,4 +1,5 @@
 ---
+import { localize, unlocalize } from '../lib/url';
 import { ArrowRight, Plus } from '@lucide/astro';
 import { faqs } from '../data/site';
 import Button from './ui/Button.astro';
@@ -16,7 +17,7 @@ const shown = limit ? faqs.slice(0, limit) : faqs;
 
 // This component renders on the home page and on /faq. Linking /faq to itself
 // would be a dead control, so the CTA only appears away from that route.
-const onFaqPage = Astro.url.pathname.replace(/\/+$/, '') === '/faq';
+const onFaqPage = unlocalize(Astro.url.pathname) === '/faq';
 ---
 
 {/* Native <details>/<summary> — accessible and keyboard-operable, zero JS. */}
@@ -54,7 +55,7 @@ const onFaqPage = Astro.url.pathname.replace(/\/+$/, '') === '/faq';
 		{
 			!onFaqPage && (
 				<div class="mt-12 text-center">
-					<Button href="/faq" variant="secondary" class="group">
+					<Button href={localize('/faq')} variant="secondary" class="group">
 						See all FAQ
 						<ArrowRight
 							class="h-4 w-4 transition-transform group-hover:translate-x-1"

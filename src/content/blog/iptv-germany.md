@@ -38,7 +38,7 @@ faq:
 
 **IPTV Germany in one sentence: the technology is completely legal, but watching an unlicensed IPTV stream is not, and 2026 is the year enforcement caught up with it.** IPTV simply means television delivered over your internet connection, which is how millions of German households already watch MagentaTV, waipu.tv or Zattoo. The legal risk sits with *where* the stream comes from: a provider without the rights to Bundesliga, Sky or DAZN content is selling something it can't legally sell, and since 2017 EU law no longer treats watching such streams as harmless.
 
-This guide is for English speakers living in Germany (expats, students, international families) who want to understand the rules before choosing a TV setup. It covers the law, the 2026 crackdown, who actually holds the football rights, and a checklist for judging any provider, including us. It's part of our wider guide on [watching TV from home abroad](/blog/watch-tv-abroad).
+This guide is for English speakers living in Germany (expats, students, international families) who want to understand the rules before choosing a TV setup. It covers the law, the 2026 crackdown, who actually holds the football rights, and a checklist for judging any provider, including us. It's part of our wider guide on [watching TV from home abroad](/blog/watch-tv-abroad/en/).
 
 ## Quick questions
 
@@ -122,7 +122,7 @@ English speakers in Germany have more legal options than ever, and most of them 
 | MagentaTV, GigaTV, waipu.tv, Zattoo | Licensed live German TV over the internet, plus some international channels | Live TV, news, German channels |
 | Free-to-air ARD, ZDF and others | German public and private TV | Covered by the Rundfunkbeitrag |
 
-Prices change often, so check each provider's own site rather than relying on figures in an article, including ours. For how these platforms actually deliver German TV over your broadband line, and what the new DVB-I channel list will change, read our guide to [internet TV in Germany (IPTV Fernsehen)](/blog/iptv-fernsehen).
+Prices change often, so check each provider's own site rather than relying on figures in an article, including ours. For how these platforms actually deliver German TV over your broadband line, and what the new DVB-I channel list will change, read our guide to [internet TV in Germany (IPTV Fernsehen)](/blog/iptv-fernsehen/en/).
 
 One cost nobody avoids: the **Rundfunkbeitrag**, the public-broadcasting fee, is charged per household at **€18.36 a month in 2026**. The KEF commission has recommended €18.64 from January 2027, but all 16 federal states must approve it, so that figure is not final. You pay it whether you watch IPTV, satellite, only Netflix, or nothing at all.
 
@@ -136,7 +136,7 @@ Before paying any IPTV provider in Germany, check five things: who runs it, what
 4. **Are the terms written down?** Look for published terms of service, a refund policy and a privacy policy that matches German data-protection law (GDPR).
 5. **Can you test it?** A short trial lets you check picture quality, stability on a Saturday evening and support response times before committing.
 
-The same checklist applies to any service you are considering, including ours. If you have questions about what Net IPTV offers in Germany, ask our support team before you subscribe and read our [terms](/terms) and [FAQ](/faq) first.
+The same checklist applies to any service you are considering, including ours. If you have questions about what Net IPTV offers in Germany, ask our support team before you subscribe and read our [terms](/terms/en/) and [FAQ](/faq/en/) first.
 
 ## Internet speed and setup in Germany
 
@@ -148,7 +148,7 @@ A few practical points for German homes:
 - **Count your streams.** Two people watching 4K at once needs roughly double the bandwidth.
 - **Mobile data works but adds up.** An hour of HD streaming uses several gigabytes, which matters on a capped German mobile contract.
 
-Setting up a licensed app is usually a download from the LG, Samsung, Fire TV or Google Play store and a login. If you go with Net IPTV, our step-by-step guide on [how to activate Net IPTV on every device](/blog/how-to-activate-net-iptv) walks through Smart TVs, Fire TV Stick, phones, MAG boxes and computers.
+Setting up a licensed app is usually a download from the LG, Samsung, Fire TV or Google Play store and a login. If you go with Net IPTV, our step-by-step guide on [how to activate Net IPTV on every device](/blog/how-to-activate-net-iptv/en/) walks through Smart TVs, Fire TV Stick, phones, MAG boxes and computers.
 
 ## Common misconceptions about IPTV in Germany
 

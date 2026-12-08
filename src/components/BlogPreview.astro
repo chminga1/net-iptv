@@ -1,4 +1,5 @@
 ---
+import { localize } from '../lib/url';
 import { Image } from 'astro:assets';
 import { ArrowRight, Image as ImageIcon } from '@lucide/astro';
 import { HOME_POST_COUNT, placeholderPosts } from '../data/blog';
@@ -97,7 +98,7 @@ const featured = (published.length ? published.map(toCard) : placeholderPosts).s
 		</ul>
 
 		<div class="mt-12 text-center">
-			<Button href="/blog" variant="secondary" class="group">
+			<Button href={localize('/blog')} variant="secondary" class="group">
 				See all
 				<ArrowRight
 					class="h-4 w-4 transition-transform group-hover:translate-x-1"

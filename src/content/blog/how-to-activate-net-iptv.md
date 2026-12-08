@@ -53,7 +53,7 @@ howto:
 
 **How to activate Net IPTV in short: you choose a plan, open the welcome email that arrives within about 60 seconds of payment, install a player app on your device, and sign in with the details from that email or send support your device's MAC address.** On most devices the whole process takes under five minutes, and you don't need any technical knowledge to get it right.
 
-This guide covers every device we support, in the order most people set them up: Smart TVs, Fire TV Stick, Android and iOS, MAG boxes, and Windows or macOS. It also covers the five most common causes of an "it isn't working" moment, so you can fix them yourself in a minute. If you prefer to see the short version per device first, our [supported devices page](/devices) has quick step lists for each platform.
+This guide covers every device we support, in the order most people set them up: Smart TVs, Fire TV Stick, Android and iOS, MAG boxes, and Windows or macOS. It also covers the five most common causes of an "it isn't working" moment, so you can fix them yourself in a minute. If you prefer to see the short version per device first, our [supported devices page](/devices/en/) has quick step lists for each platform.
 
 ## Quick questions
 
@@ -178,8 +178,8 @@ Once you're watching, three settings make daily use noticeably better: set your 
 - **Catch-up.** Major channels carry 7-day catch-up, so you can scroll back through the guide and play anything from the past week.
 - **Audio and subtitles.** Multi-language audio and subtitles are available on many channels and titles; switch them from the player's playback menu.
 
-Any other question is probably answered in our [FAQ](/faq), and support is available around the clock on [WhatsApp or live chat](/contact).
+Any other question is probably answered in our [FAQ](/faq/en/), and support is available around the clock on [WhatsApp or live chat](/contact/en/).
 
 ## Conclusion
 
-Activating Net IPTV comes down to the welcome email, the right player for your device, and either a sign-in or a MAC address sent to support. That covers Smart TVs, Fire TV Stick, Android, iPhone, MAG boxes and computers, usually in under five minutes. If you haven't chosen a plan yet, compare them on the [pricing page](/pricing), or ask for a free trial and run through this guide on your own TV first.
+Activating Net IPTV comes down to the welcome email, the right player for your device, and either a sign-in or a MAC address sent to support. That covers Smart TVs, Fire TV Stick, Android, iPhone, MAG boxes and computers, usually in under five minutes. If you haven't chosen a plan yet, compare them on the [pricing page](/pricing/en/), or ask for a free trial and run through this guide on your own TV first.

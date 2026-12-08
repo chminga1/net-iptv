@@ -38,7 +38,7 @@ faq:
 
 **IPTV Fernsehen is simply the German name for television delivered over the internet: the same live channels you get through cable, satellite or an antenna, streamed to your TV through your broadband line instead.** In Germany it is mainstream and fully licensed when it comes from providers such as MagentaTV, Vodafone GigaTV, waipu.tv or Zattoo. And in late 2026 it is changing again, as a new standard called DVB-I starts putting internet channels and broadcast channels into one list on your TV.
 
-If you are an English speaker who has just moved to Germany, you will meet the phrase on router boxes, rental listings and electronics-store shelves. This guide explains what it means, how it works, how it compares with the other ways Germans watch TV, and what DVB-I will change for you. It is part of our wider guide to [watching TV from home while you live abroad](/blog/watch-tv-abroad).
+If you are an English speaker who has just moved to Germany, you will meet the phrase on router boxes, rental listings and electronics-store shelves. This guide explains what it means, how it works, how it compares with the other ways Germans watch TV, and what DVB-I will change for you. It is part of our wider guide to [watching TV from home while you live abroad](/blog/watch-tv-abroad/en/).
 
 ## Quick questions
 
@@ -59,7 +59,7 @@ In German usage you will see two kinds of internet TV lumped together:
 - **Operator IPTV**, sold by your internet provider as part of a broadband contract. MagentaTV from Deutsche Telekom and Vodafone GigaTV are the best-known examples.
 - **Internet TV apps** (often called OTT, "over the top") that work on any connection, whichever company supplies it. waipu.tv, Zattoo and Joyn are the main ones, alongside the broadcasters' own apps such as the ARD Mediathek, the ZDFmediathek and RTL+.
 
-Both are legal, licensed services. The legal questions start only with unlicensed resellers, which we cover in our guide to [IPTV in Germany and the 2026 crackdown](/blog/iptv-germany).
+Both are legal, licensed services. The legal questions start only with unlicensed resellers, which we cover in our guide to [IPTV in Germany and the 2026 crackdown](/blog/iptv-germany/en/).
 
 ## How IPTV Fernsehen works
 
@@ -125,9 +125,9 @@ For most English speakers in Germany, IPTV Fernsehen is the easiest way to get G
 
 ![An expat setting up internet TV with a streaming stick in a newly rented flat in Germany, surrounded by moving boxes](../../assets/blog/iptv-fernsehen-3.webp)
 
-**Getting English content.** German live TV is mostly dubbed into German. Some channels offer the original soundtrack on selected films and series, and international news channels appear in several line-ups, but most expats pair German live TV with a streaming service that has original audio. Our hub on [watching home TV from abroad](/blog/watch-tv-abroad) compares those options.
+**Getting English content.** German live TV is mostly dubbed into German. Some channels offer the original soundtrack on selected films and series, and international news channels appear in several line-ups, but most expats pair German live TV with a streaming service that has original audio. Our hub on [watching home TV from abroad](/blog/watch-tv-abroad/en/) compares those options.
 
-**Setting up the TV.** Whatever service you pick, setup comes down to installing the right app, signing in, and making sure the TV is on 5 GHz Wi-Fi or a network cable rather than a weak 2.4 GHz signal through a concrete wall. If you choose Net IPTV, our guide on [activating Net IPTV on a Smart TV, Fire TV Stick or phone](/blog/how-to-activate-net-iptv) walks through every device step by step.
+**Setting up the TV.** Whatever service you pick, setup comes down to installing the right app, signing in, and making sure the TV is on 5 GHz Wi-Fi or a network cable rather than a weak 2.4 GHz signal through a concrete wall. If you choose Net IPTV, our guide on [activating Net IPTV on a Smart TV, Fire TV Stick or phone](/blog/how-to-activate-net-iptv/en/) walks through every device step by step.
 
 ### The costs nobody avoids
 

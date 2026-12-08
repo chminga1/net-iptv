@@ -1,6 +1,7 @@
 import type { Element } from 'hast';
 import type { HastPluginEntry, HastVisitorContext } from 'satteri';
 import { whatsappLink } from '../data/site';
+import { localize } from './url';
 
 /**
  * Sätteri hast plugin that injects mid-article calls to action into blog
@@ -37,7 +38,7 @@ const VARIANTS: readonly CtaVariant[] = [
 	{
 		label: 'Compare plans and prices',
 		note: '1, 3, 6 or 12 months · 7-day money-back guarantee',
-		href: '/pricing',
+		href: localize('/pricing'),
 		external: false,
 	},
 ];

@@ -1,3 +1,4 @@
+import { localize } from '../lib/url';
 /**
  * Single source of truth for navigation and marketing copy.
  * Pages and components import from here so a channel count or plan price is
@@ -53,19 +54,19 @@ export const site = {
 } as const;
 
 export const navLinks: readonly NavLink[] = [
-	{ label: 'Home', href: '/' },
-	{ label: 'Features', href: '/features' },
-	{ label: 'Pricing', href: '/pricing' },
-	{ label: 'Blog', href: '/blog' },
-	{ label: 'FAQ', href: '/faq' },
-	{ label: 'Contact', href: '/contact' },
+	{ label: 'Home', href: localize('/') },
+	{ label: 'Features', href: localize('/features') },
+	{ label: 'Pricing', href: localize('/pricing') },
+	{ label: 'Blog', href: localize('/blog') },
+	{ label: 'FAQ', href: localize('/faq') },
+	{ label: 'Contact', href: localize('/contact') },
 ];
 
 /** Secondary/legal routes, shown under the header's "More" dropdown. */
 export const moreLinks: readonly NavLink[] = [
-	{ label: 'Terms of Service', href: '/terms' },
-	{ label: 'Devices', href: '/devices' },
-	{ label: 'Privacy Policy', href: '/privacy' },
+	{ label: 'Terms of Service', href: localize('/terms') },
+	{ label: 'Devices', href: localize('/devices') },
+	{ label: 'Privacy Policy', href: localize('/privacy') },
 ];
 
 export const plans: readonly Plan[] = [

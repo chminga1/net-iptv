@@ -104,7 +104,7 @@ Each country's broadcasters handle viewers abroad differently, but the pattern i
 
 **Other home countries.** Many national broadcasters offer an international channel or package designed specifically for citizens abroad, and diaspora channel packs, for example in Arabic, Hindi or Portuguese, are often available through IPTV and pay-TV platforms.
 
-**Country-by-country rules.** The law and enforcement around streaming differ a lot between countries. Germany is a good example of how strict it can be: our guide to [IPTV in Germany](/blog/iptv-germany) covers the legal situation, the 2026 crackdown on unlicensed services and the licensed alternatives available there. If you are setting up TV in a German flat, our explainer on [IPTV Fernsehen and the new DVB-I standard](/blog/iptv-fernsehen) shows how German TV over the internet compares with cable and satellite.
+**Country-by-country rules.** The law and enforcement around streaming differ a lot between countries. Germany is a good example of how strict it can be: our guide to [IPTV in Germany](/blog/iptv-germany/en/) covers the legal situation, the 2026 crackdown on unlicensed services and the licensed alternatives available there. If you are setting up TV in a German flat, our explainer on [IPTV Fernsehen and the new DVB-I standard](/blog/iptv-fernsehen/en/) shows how German TV over the internet compares with cable and satellite.
 
 ## About VPNs and geo-blocking
 
@@ -157,7 +157,7 @@ A sensible way to budget:
 - **Remember local fees.** Some countries charge a household broadcasting fee regardless of what you watch; Germany's Rundfunkbeitrag is one example.
 - **Prefer short terms first.** Abroad, connection quality is less predictable, so trial or a short plan before committing to a year.
 
-For reference, Net IPTV's plans and the connections each includes are listed on our [pricing page](/pricing).
+For reference, Net IPTV's plans and the connections each includes are listed on our [pricing page](/pricing/en/).
 
 ## Common mistakes expats make with home TV
 
@@ -197,7 +197,7 @@ How to approach it:
 - **Test before big events.** Live sport is the most demanding thing your connection will stream, so check stability well before a final or a derby.
 - **Be wary of "every match" offers.** Rights are rarely available as a single cheap bundle anywhere; offers that claim otherwise are usually unlicensed.
 
-For a detailed example of how sports rights work in one country, see how the Bundesliga is split between broadcasters in our [IPTV Germany guide](/blog/iptv-germany).
+For a detailed example of how sports rights work in one country, see how the Bundesliga is split between broadcasters in our [IPTV Germany guide](/blog/iptv-germany/en/).
 
 ## Home TV for children and language learning
 

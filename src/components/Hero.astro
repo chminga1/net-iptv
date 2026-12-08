@@ -1,4 +1,5 @@
 ---
+import { localize } from '../lib/url';
 import { Image } from 'astro:assets';
 import { ArrowRight } from '@lucide/astro';
 import heroBg from '../assets/hero-bg.webp';
@@ -97,7 +98,7 @@ import Button from './ui/Button.astro';
 				/>
 			</Button>
 			<Button
-				href="/features"
+				href={localize('/features')}
 				size="lg"
 				variant="secondary"
 				class="w-full sm:w-auto"

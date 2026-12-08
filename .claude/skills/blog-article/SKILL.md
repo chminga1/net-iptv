@@ -52,13 +52,13 @@ Present a short brief:
 
 ```
 Keyword:      <primary>  (+ variants)
-URL:          /blog/<slug>
+URL:          /blog/<slug>/en/
 Cluster/role: <cluster> · <role>   Intent: <intent>
 Template:     ARTICLE_SPEC §3.x
-Upward links: pillar /blog/iptv-guide [live?] · hub /blog/<hub> [live?]
-Siblings to link (live only): /blog/a, /blog/b, /blog/c
-Bridge link (optional): /blog/<x> in <bridge cluster>
-Back-links after publish: hub section "<H2>", siblings /blog/a, /blog/b
+Upward links: pillar /blog/iptv-guide/en/ [live?] · hub /blog/<hub>/en/ [live?]
+Siblings to link (live only): /blog/a/en/, /blog/b/en/, /blog/c/en/
+Bridge link (optional): /blog/<x>/en/ in <bridge cluster>
+Back-links after publish: hub section "<H2>", siblings /blog/a/en/, /blog/b/en/
 H2 outline: …
 Target length: ≥ <min> words
 ```
@@ -83,7 +83,7 @@ Add or confirm the `KEYWORD_MAP` row in `src/data/blog-strategy.ts`, placed in i
 Create `src/content/blog/<slug>.md` following ARTICLE_SPEC exactly:
 - frontmatter fields exactly as in §2 (cluster, role, intent and primaryKeyword identical to the map row; `publishDate` and `updateDate` = today)
 - the body template for the role and intent (§3); direct answer first; a 40–60 word answer under every H2; quick-question jump links matching the auto-generated heading IDs
-- contextual links per the contract (STRATEGY §6), root-relative, varied keyword-rich anchors
+- contextual links per the contract (STRATEGY §6), root-relative in the `/en/` form (`/blog/<slug>/en/`, `/pricing/en/`), varied keyword-rich anchors
 - no H1, no FAQ section, no CTA buttons, no related-posts list in the body (the page adds them)
 - English (UK/US-neutral spelling unless the article targets one market); first-hand, specific, honest; no promises of specific copyrighted content "for free", no instructions to break the law
 
@@ -103,7 +103,7 @@ npm run build
 
 - `[blog] … strategy error(s)` → fix them, then rebuild. Never weaken the validator to pass.
 - `[blog] warning:` lines for this post → fix them, or tell the user why one is acceptable (e.g. a hub over 12 links).
-- Check the jump links: every `#anchor` in the quick-questions block must match an `id="…"` in `.vercel/output/static/blog/<slug>/index.html`.
+- Check the jump links: every `#anchor` in the quick-questions block must match an `id="…"` in `.vercel/output/static/blog/<slug>/en/index.html`.
 
 ## 9. Report
 

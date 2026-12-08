@@ -1,15 +1,16 @@
 ---
+import { localize } from '../../../lib/url';
 import { getImage, Image } from 'astro:assets';
 import { render } from 'astro:content';
 import { ChevronRight, MessageCircle, Plus, Sparkles } from '@lucide/astro';
-import Layout from '../../layouts/Layout.astro';
-import Header from '../../components/Header.astro';
-import Footer from '../../components/Footer.astro';
-import Badge from '../../components/ui/Badge.astro';
-import Button from '../../components/ui/Button.astro';
-import RelatedGuides from '../../components/blog/RelatedGuides.astro';
+import Layout from '../../../layouts/Layout.astro';
+import Header from '../../../components/Header.astro';
+import Footer from '../../../components/Footer.astro';
+import Badge from '../../../components/ui/Badge.astro';
+import Button from '../../../components/ui/Button.astro';
+import RelatedGuides from '../../../components/blog/RelatedGuides.astro';
 import {
-	BLOG_PATH,
+	BLOG_URL,
 	getAuthor,
 	getCluster,
 	getPosts,
@@ -18,15 +19,15 @@ import {
 	relatedGuides,
 	topicUrl,
 	type Post,
-} from '../../lib/blog';
+} from '../../../lib/blog';
 import {
 	blogPostingSchema,
 	breadcrumbSchema,
 	faqSchema,
 	howToSchema,
 	type Crumb,
-} from '../../lib/blog-schema';
-import { site, whatsappLink } from '../../data/site';
+} from '../../../lib/blog-schema';
+import { site, whatsappLink } from '../../../data/site';
 
 export async function getStaticPaths() {
 	const posts = await getPosts();
@@ -59,8 +60,8 @@ const ogImage = data.cover
 	: undefined;
 
 const crumbs: Crumb[] = [
-	{ name: 'Home', path: '/' },
-	{ name: 'Blog', path: BLOG_PATH },
+	{ name: 'Home', path: localize('/') },
+	{ name: 'Blog', path: BLOG_URL },
 	{ name: cluster.name, path: topicUrl(cluster.id) },
 	{ name: data.title, path },
 ];
@@ -217,7 +218,7 @@ const schema = [
 							<MessageCircle class="h-4 w-4" aria-hidden="true" />
 							Get a free trial
 						</Button>
-						<Button href="/pricing" variant="secondary">See plans</Button>
+						<Button href={localize('/pricing')} variant="secondary">See plans</Button>
 					</div>
 				</section>
 

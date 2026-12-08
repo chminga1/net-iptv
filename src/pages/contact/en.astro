@@ -1,13 +1,14 @@
 ---
+import { localize } from '../../lib/url';
 import { ArrowRight, Mail, MessageCircle, MessagesSquare } from '@lucide/astro';
-import Layout from '../layouts/Layout.astro';
-import Header from '../components/Header.astro';
-import PageHeader from '../components/PageHeader.astro';
-import Footer from '../components/Footer.astro';
-import Badge from '../components/ui/Badge.astro';
-import Button from '../components/ui/Button.astro';
-import Card from '../components/ui/Card.astro';
-import { site, whatsappUrl } from '../data/site';
+import Layout from '../../layouts/Layout.astro';
+import Header from '../../components/Header.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import Footer from '../../components/Footer.astro';
+import Badge from '../../components/ui/Badge.astro';
+import Button from '../../components/ui/Button.astro';
+import Card from '../../components/ui/Card.astro';
+import { site, whatsappUrl } from '../../data/site';
 
 const channels = [
 	{
@@ -118,7 +119,7 @@ const label = 'block text-sm font-medium text-fg';
 						</p>
 
 						{/*
-							Submitted with fetch to /api/contact, which relays via Resend.
+							Submitted with fetch to /api/contact/, which relays via Resend.
 							Deliberately no action/method: the endpoint speaks JSON, so a
 							native form POST would render a raw 415 error page. Without
 							JavaScript the <noscript> note below points at the direct
@@ -240,7 +241,7 @@ const label = 'block text-sm font-medium text-fg';
 						<p class="mt-8 border-t border-border pt-6 text-sm text-fg-muted">
 							Looking for setup instructions instead?
 							<a
-								href="/devices"
+								href={localize('/devices')}
 								class="font-semibold text-link hover:underline"
 							>
 								Browse device guides &rarr;
@@ -298,7 +299,7 @@ const label = 'block text-sm font-medium text-fg';
 			const payload = Object.fromEntries(new FormData(form).entries());
 
 			try {
-				const response = await fetch('/api/contact', {
+				const response = await fetch('/api/contact/', {
 					method: 'POST',
 					headers: { 'Content-Type': 'application/json' },
 					body: JSON.stringify(payload),

@@ -213,7 +213,7 @@ Use at least 15 relevant entities per article, in context. Pick by angle.
 - [ ] 2–4 sibling links; at most 1 bridge link; ≤ 12 total
 - [ ] `/pricing` once (commercial and transactional)
 - [ ] 1 outbound authority link
-- [ ] Root-relative internal links only; no `(#)` placeholders; no "see also" list
+- [ ] Root-relative internal links only, in the `/en/` form (`/blog/<slug>/en/`, `/pricing/en/`); no `(#)` placeholders; no "see also" list
 
 **Media and schema**
 - [ ] Cover and `coverAlt` (or a deliberate placeholder)

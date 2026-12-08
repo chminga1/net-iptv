@@ -13,12 +13,19 @@ import {
 } from '../data/blog-strategy';
 import type { BlogPost } from '../data/blog';
 import { moreLinks, navLinks } from '../data/site';
+import { isLocalized, localize, unlocalize } from './url';
 
 export type Post = CollectionEntry<'blog'>;
 
+/** Plain (suffix-less) paths, used for routing logic and link validation. */
 export const BLOG_PATH = '/blog';
-export const postUrl = (slug: string): string => `${BLOG_PATH}/${slug}`;
-export const topicUrl = (cluster: string): string => `${BLOG_PATH}/topic/${cluster}`;
+export const postPath = (slug: string): string => `${BLOG_PATH}/${slug}`;
+export const topicPath = (cluster: string): string => `${BLOG_PATH}/topic/${cluster}`;
+
+/** Public URLs (with the /en/ suffix), used for hrefs, canonicals and schema. */
+export const BLOG_URL = localize(BLOG_PATH);
+export const postUrl = (slug: string): string => localize(postPath(slug));
+export const topicUrl = (cluster: string): string => localize(topicPath(cluster));
 
 export const getCluster = (id: string): Cluster => {
 	const cluster = CLUSTERS.find((c) => c.id === id);
@@ -134,7 +141,10 @@ let validated = false;
 const INTERNAL_LINK =
 	/\]\((\/[^)\s#?]*)[^)]*\)|href=["'](\/[^"'#?]*)[^"']*["']/g;
 
-/** Root-relative internal links in a Markdown body, trailing slash removed. */
+/**
+ * Root-relative internal links in a Markdown body, exactly as written but
+ * without the #hash/?query and the trailing slash (/pricing/en/ → /pricing/en).
+ */
 export function internalLinks(body = ''): string[] {
 	const links: string[] = [];
 	for (const match of body.matchAll(INTERNAL_LINK)) {
@@ -159,7 +169,7 @@ function checkRegistry(errors: string[]): void {
 	for (const entry of KEYWORD_MAP) {
 		if (slugs.has(entry.slug)) errors.push(`Slug "${entry.slug}" appears twice in KEYWORD_MAP.`);
 		slugs.add(entry.slug);
-		for (const k of [entry.keyword, ...entry.variants]) claim(k, postUrl(entry.slug));
+		for (const k of [entry.keyword, ...entry.variants]) claim(k, postPath(entry.slug));
 	}
 	for (const reserved of RESERVED_KEYWORDS) {
 		for (const k of reserved.keywords) claim(k, reserved.owner);
@@ -207,8 +217,18 @@ function checkPost(
 	if (words < min) warnings.push(`${at}: ${words} words, below the ${d.role} minimum of ${min}.`);
 
 	// --- links ---------------------------------------------------------------
-	const staticRoutes = new Set(['/', BLOG_PATH, ...navLinks.map((l) => l.href), ...moreLinks.map((l) => l.href)]);
-	const links = internalLinks(body);
+	const staticRoutes = new Set(
+		['/', BLOG_PATH, ...navLinks.map((l) => l.href), ...moreLinks.map((l) => l.href)].map(unlocalize),
+	);
+	// Every internal link must use the public /en/ form; the checks below then
+	// work on the plain path (/blog/slug/en/ → /blog/slug).
+	const rawLinks = internalLinks(body).filter((link) => !link.startsWith('/_'));
+	for (const link of rawLinks) {
+		if (!isLocalized(link)) {
+			errors.push(`${at}: links to ${link}, an old URL. Use ${localize(link)} (every page URL ends in /en/).`);
+		}
+	}
+	const links = rawLinks.map(unlocalize);
 	const cluster = getCluster(d.cluster);
 	const published = new Set(posts.map((p) => p.id));
 
@@ -238,21 +258,21 @@ function checkPost(
 	}
 
 	const linksTo = (path: string) => links.includes(path);
-	if (d.role !== 'pillar' && published.has(PILLAR_SLUG) && !linksTo(postUrl(PILLAR_SLUG))) {
+	if (d.role !== 'pillar' && published.has(PILLAR_SLUG) && !linksTo(postPath(PILLAR_SLUG))) {
 		warnings.push(`${at}: missing the upward link to the pillar ${postUrl(PILLAR_SLUG)}.`);
 	}
-	if (d.role === 'spoke' && cluster.hub !== PILLAR_SLUG && published.has(cluster.hub) && !linksTo(postUrl(cluster.hub))) {
+	if (d.role === 'spoke' && cluster.hub !== PILLAR_SLUG && published.has(cluster.hub) && !linksTo(postPath(cluster.hub))) {
 		warnings.push(`${at}: missing the upward link to its hub ${postUrl(cluster.hub)}.`);
 	}
 	if (d.role === 'pillar') {
 		for (const c of CLUSTERS) {
-			if (c.hub !== PILLAR_SLUG && published.has(c.hub) && !linksTo(postUrl(c.hub))) {
+			if (c.hub !== PILLAR_SLUG && published.has(c.hub) && !linksTo(postPath(c.hub))) {
 				warnings.push(`${at}: pillar does not link down to the "${c.id}" hub ${postUrl(c.hub)}.`);
 			}
 		}
 	}
 	if ((d.intent === 'commercial' || d.intent === 'transactional') && !linksTo('/pricing')) {
-		warnings.push(`${at}: ${d.intent} article without a /pricing link.`);
+		warnings.push(`${at}: ${d.intent} article without a ${localize('/pricing')} link.`);
 	}
 	if (links.length > CONTENT_RULES.maxInternalLinks) {
 		warnings.push(`${at}: ${links.length} internal links; the cap is ${CONTENT_RULES.maxInternalLinks}.`);

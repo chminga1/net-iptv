@@ -38,7 +38,7 @@ faq:
 
 **This Net IPTV review is written by the Net IPTV team, so instead of giving ourselves five stars, we'll show you exactly what you get, where the service falls short, and how to check every claim yourself before you pay a cent.** In short: Net IPTV is an IPTV subscription with 22,000+ live channels and 80,000+ films and series in 4K, FHD and HD, plans from €15 a month or €70 a year, a free trial, and a 7-day money-back guarantee written into the terms.
 
-Many "reviews" of IPTV services are written by affiliates paid per sign-up, or by the provider pretending to be an independent reviewer. We'd rather be upfront about who's writing. Everything below can be checked against our pricing page, [terms](/terms) and [FAQ](/faq). Where we make a claim you can't check from your sofa, we tell you how to test it during the trial. To compare us with other providers on the same terms, use our guide on [how to choose the best IPTV service](/blog/best-iptv-service).
+Many "reviews" of IPTV services are written by affiliates paid per sign-up, or by the provider pretending to be an independent reviewer. We'd rather be upfront about who's writing. Everything below can be checked against our pricing page, [terms](/terms/en/) and [FAQ](/faq/en/). Where we make a claim you can't check from your sofa, we tell you how to test it during the trial. To compare us with other providers on the same terms, use our guide on [how to choose the best IPTV service](/blog/best-iptv-service/en/).
 
 ## Quick questions
 
@@ -69,7 +69,7 @@ The core features in detail:
 - **Devices:** Smart TVs (Samsung, LG, Android TV), Amazon Fire TV Stick, Apple TV, iPhone and iPad, Android phones and tablets, MAG boxes, Windows and macOS, plus Xbox and PlayStation.
 - **Activation:** login details by email, usually within 60 seconds of payment.
 
-Our [features page](/features) covers the technical side, such as the network and adaptive streaming, in more depth.
+Our [features page](/features/en/) covers the technical side, such as the network and adaptive streaming, in more depth.
 
 ## Net IPTV plans and prices compared
 
@@ -98,7 +98,7 @@ Net IPTV is prepaid with no contract. You pay for the term you choose, plans don
 
 **Renewal.** Subscriptions end at the close of their term unless you opted into auto-renewal at checkout. If you did, you can switch it off from your account or by messaging support, and the cancellation takes effect at the end of the current term.
 
-**Refunds.** The [refund section of our terms](/terms#refunds) gives a 7-day money-back guarantee from the date of first activation. Contact support within that window and the refund is processed to the original payment method, typically within five business days. It covers the first subscription period, not renewals, and it doesn't apply to accounts used in breach of the acceptable-use rules, such as publicly shared credentials.
+**Refunds.** The [refund section of our terms](/terms/en/#refunds) gives a 7-day money-back guarantee from the date of first activation. Contact support within that window and the refund is processed to the original payment method, typically within five business days. It covers the first subscription period, not renewals, and it doesn't apply to accounts used in breach of the acceptable-use rules, such as publicly shared credentials.
 
 **Your statutory rights.** The guarantee is a promise in our terms, separate from consumer law. If you live in the EU, online purchases normally come with a [14-day right of withdrawal](https://europa.eu/youreurope/citizens/consumers/shopping/returns/index_en.htm), but for digital content and services that right can end once the service starts, if you expressly agreed to that at checkout. That's why we state our own 7-day guarantee in writing rather than relying on the general rule.
 
@@ -129,7 +129,7 @@ Use the trial to run these checks:
 | Support | Send a question late at night | A real answer within minutes |
 | Your devices | Install on every screen you plan to use | Each one activates without workarounds |
 
-If the trial passes those six checks on your connection, the service will behave the same once you're paying. If it doesn't, you've lost nothing. Our guide on [how to activate Net IPTV](/blog/how-to-activate-net-iptv) shows the setup for every device, so you can run the trial on your own.
+If the trial passes those six checks on your connection, the service will behave the same once you're paying. If it doesn't, you've lost nothing. Our guide on [how to activate Net IPTV](/blog/how-to-activate-net-iptv/en/) shows the setup for every device, so you can run the trial on your own.
 
 ![A couple watching a live football match on a large TV on a Saturday evening, testing Net IPTV at peak time](../../assets/blog/net-iptv-review-3.webp)
 
@@ -137,7 +137,7 @@ If the trial passes those six checks on your connection, the service will behave
 
 A legitimate IPTV provider can be checked: it publishes its prices, terms and refund policy, takes payments with buyer protection, lets you test before you buy, and answers questions before you're a customer. Here's how Net IPTV measures up against that standard, and how to apply it to any service.
 
-- **Published terms and policies.** Net IPTV publishes its [terms of service](/terms), privacy policy and refund rules. Read them; a provider without them gives you nothing to hold it to.
+- **Published terms and policies.** Net IPTV publishes its [terms of service](/terms/en/), privacy policy and refund rules. Read them; a provider without them gives you nothing to hold it to.
 - **Payment protection.** Card and PayPal payments are accepted. Be wary of any provider that only takes cryptocurrency or gift cards.
 - **A trial before payment.** Available without card details, as described above.
 - **Plausible promises.** Treat any service that promises "every channel in the world" for a couple of euros with suspicion, and judge us by what you can see during the trial rather than by a number on a page.
@@ -147,4 +147,4 @@ We can't decide for you whether a service is right for your household or legal w
 
 ## Conclusion
 
-Net IPTV offers a large live-TV and on-demand library on the devices you already own, with prepaid plans from €15 a month to €70 for 14 months, no contract, and a 7-day money-back guarantee in the terms. Its limits are real: your connection sets the picture quality, line-ups can differ abroad, and the monthly plan is single-screen. Don't take our word for any of it: start a trial, run the six checks above at peak time, and compare the plans on the [pricing page](/pricing) once you're satisfied.
+Net IPTV offers a large live-TV and on-demand library on the devices you already own, with prepaid plans from €15 a month to €70 for 14 months, no contract, and a 7-day money-back guarantee in the terms. Its limits are real: your connection sets the picture quality, line-ups can differ abroad, and the monthly plan is single-screen. Don't take our word for any of it: start a trial, run the six checks above at peak time, and compare the plans on the [pricing page](/pricing/en/) once you're satisfied.

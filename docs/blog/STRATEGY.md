@@ -37,7 +37,7 @@ Portugal IPTV (AstroWind, ~46 posts) was studied before building this system. It
 | Troubleshooting cluster missing; diaspora "the biggest missed opportunity" | Both are first-class clusters from day one (`troubleshooting`, `watch-abroad`) |
 | Hubs and the "related guides" box were planned but never built | Hubs are defined per cluster; a related-guides box (pillar → hub → siblings) renders automatically under every post |
 | Linking rules were documented but not checked | The build checks broken links, links to unpublished posts, missing upward links, link count and the pricing link |
-| Absolute URLs hard-coded in Markdown (the domain moved once) | **Root-relative** links (`/blog/slug`), validated at build; canonicals and schema use the configured site URL |
+| Absolute URLs hard-coded in Markdown (the domain moved once) | **Root-relative** links in the `/en/` form (`/blog/slug/en/`), validated at build; canonicals and schema use the configured site URL |
 | FAQs written twice (body H3s and frontmatter) | FAQs live **only** in frontmatter; the page renders them and the schema from the same data |
 | Flat 4,000-word floor for every post | Length by role: pillar 4,000+, hub 3,000+, spoke 1,800+ (and longer when the results page demands it) |
 | No validation that a post matched the plan | A post can only build if its slug, cluster, role and keyword match its keyword-map row |
@@ -69,13 +69,15 @@ Portugal IPTV (AstroWind, ~46 posts) was studied before building this system. It
 
 ### URLs and pages
 
+**Every page URL ends in `/en/`**, with the trailing slash: `/en/` (home), `/pricing/en/`, `/blog/en/`, `/blog/<slug>/en/`. The site is English-only; the suffix is a fixed part of the URL, not a language switch. `src/lib/url.ts` (`localize()`) defines the scheme, and the old suffix-less URLs 301 to the new ones (`astro.config.mjs`). Elsewhere in these docs, `/blog/<slug>` names an article; **in Markdown always write the full form** `/blog/<slug>/en/`. The build rejects a link without the suffix.
+
 | URL | Source | Notes |
 |---|---|---|
-| `/blog` | `src/pages/blog/index.astro` | All posts, pillar first, with topic links. Shows placeholders until the first post |
-| `/blog/<slug>` | `src/pages/blog/[slug].astro` | Article page; `<slug>` = filename in `src/content/blog/` |
-| `/blog/topic/<cluster>` | `src/pages/blog/topic/[cluster].astro` | Cluster archive, hub first. `noindex` and out of the sitemap until the cluster has 3 posts |
+| `/blog/en/` | `src/pages/blog/en.astro` | All posts, pillar first, with topic links. Shows placeholders until the first post |
+| `/blog/<slug>/en/` | `src/pages/blog/[slug]/en.astro` | Article page; `<slug>` = filename in `src/content/blog/` |
+| `/blog/topic/<cluster>/en/` | `src/pages/blog/topic/[cluster]/en.astro` | Cluster archive, hub first. `noindex` and out of the sitemap until the cluster has 3 posts |
 | `/llms.txt` | `src/pages/llms.txt.ts` | Generated: core pages + posts grouped by cluster |
-| `/robots.txt`, `/sitemap-index.xml` | generated | Sitemap URLs match canonicals (no trailing slash) |
+| `/robots.txt`, `/sitemap-index.xml` | generated | Sitemap URLs match canonicals (`https://www.netiptv.app/…/en/`) |
 
 ### What every article page renders automatically
 
@@ -164,7 +166,7 @@ Add a row to `KEYWORD_MAP` **before writing**: slug (short, keyword-led, no year
 
 ## 6. Internal linking contract
 
-Contextual links inside the body, in sentences, never as a "see also" list. Root-relative paths (`/blog/slug`, `/pricing`).
+Contextual links inside the body, in sentences, never as a "see also" list. Root-relative paths in the `/en/` form (`/blog/slug/en/`, `/pricing/en/`, `/terms/en/#refunds`). In the table below, `/pricing` and `/` mean those pages, written `/pricing/en/` and `/en/`.
 
 | From → to | Pillar | Own hub | Siblings (same cluster) | Bridge cluster | `/pricing` | Home `/` | Max total |
 |---|---|---|---|---|---|---|---|
