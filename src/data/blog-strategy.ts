@@ -595,6 +595,18 @@ export const KEYWORD_MAP: readonly KeywordEntry[] = [
 		priority: 1,
 	},
 	{
+		// German-language query, answered in English for expats in Germany:
+		// how German TV works over the internet (MagentaTV, waipu.tv, Zattoo,
+		// the DVB-I launch). iptv-germany owns legality; this owns the "how".
+		slug: 'iptv-fernsehen',
+		keyword: 'iptv fernsehen',
+		variants: ['internet fernsehen', 'fernsehen über internet', 'dvb-i germany'],
+		cluster: 'watch-abroad',
+		role: 'spoke',
+		intent: 'informational',
+		priority: 2,
+	},
+	{
 		slug: 'arabic-iptv',
 		keyword: 'arabic iptv',
 		variants: ['arabic channels iptv', 'arabic tv abroad'],

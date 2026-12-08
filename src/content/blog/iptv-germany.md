@@ -4,7 +4,7 @@ seoTitle: "IPTV Germany 2026: What's Legal and What's Safe"
 description: "IPTV Germany in 2026: the technology is legal, unlicensed streams are not. What the Kratos 2 crackdown, CUII blocks and the new Bundesliga rights mean for you."
 excerpt: "IPTV itself is legal in Germany — unlicensed streams are not. The 2026 crackdown, the Bundesliga rights split and how to check a provider."
 publishDate: 2026-11-10
-updateDate: 2026-11-10
+updateDate: 2026-12-07
 author: editorial
 cover: ../../assets/blog/iptv-germany.webp
 coverAlt: "A Berlin apartment at night with a wall-mounted smart TV glowing blue and the TV tower outside the window, representing IPTV in Germany"
@@ -122,7 +122,7 @@ English speakers in Germany have more legal options than ever, and most of them 
 | MagentaTV, GigaTV, waipu.tv, Zattoo | Licensed live German TV over the internet, plus some international channels | Live TV, news, German channels |
 | Free-to-air ARD, ZDF and others | German public and private TV | Covered by the Rundfunkbeitrag |
 
-Prices change often, so check each provider's own site rather than relying on figures in an article, including ours.
+Prices change often, so check each provider's own site rather than relying on figures in an article, including ours. For how these platforms actually deliver German TV over your broadband line, and what the new DVB-I channel list will change, read our guide to [internet TV in Germany (IPTV Fernsehen)](/blog/iptv-fernsehen).
 
 One cost nobody avoids: the **Rundfunkbeitrag**, the public-broadcasting fee, is charged per household at **€18.36 a month in 2026**. The KEF commission has recommended €18.64 from January 2027, but all 16 federal states must approve it, so that figure is not final. You pay it whether you watch IPTV, satellite, only Netflix, or nothing at all.
 

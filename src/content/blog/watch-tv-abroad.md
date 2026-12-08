@@ -4,7 +4,7 @@ seoTitle: "Watch TV From Home Abroad: Expat Guide (2026)"
 description: "How to watch TV from home abroad: what works legally, from EU portability rules to IPTV, why broadcaster apps block you, and how to set it up in your new home."
 excerpt: "Your home channels, in your language, wherever you live: the legal options, why apps block you abroad, and how to set it up properly."
 publishDate: 2026-11-10
-updateDate: 2026-11-10
+updateDate: 2026-12-07
 author: editorial
 cover: ../../assets/blog/watch-tv-abroad.webp
 coverAlt: "An expat's new apartment abroad with a smart TV glowing, representing watching TV from home abroad"
@@ -104,7 +104,7 @@ Each country's broadcasters handle viewers abroad differently, but the pattern i
 
 **Other home countries.** Many national broadcasters offer an international channel or package designed specifically for citizens abroad, and diaspora channel packs, for example in Arabic, Hindi or Portuguese, are often available through IPTV and pay-TV platforms.
 
-**Country-by-country rules.** The law and enforcement around streaming differ a lot between countries. Germany is a good example of how strict it can be: our guide to [IPTV in Germany](/blog/iptv-germany) covers the legal situation, the 2026 crackdown on unlicensed services and the licensed alternatives available there.
+**Country-by-country rules.** The law and enforcement around streaming differ a lot between countries. Germany is a good example of how strict it can be: our guide to [IPTV in Germany](/blog/iptv-germany) covers the legal situation, the 2026 crackdown on unlicensed services and the licensed alternatives available there. If you are setting up TV in a German flat, our explainer on [IPTV Fernsehen and the new DVB-I standard](/blog/iptv-fernsehen) shows how German TV over the internet compares with cable and satellite.
 
 ## About VPNs and geo-blocking
 
